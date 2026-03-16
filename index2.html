@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Beautiful Memories 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+header {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+}
+
+header p {
+  font-size: 1.2rem;
+  max-width: 700px;
+}
+
+.heart {
+  font-size: 80px;
+  margin: 25px 0;
+  animation: beat 1.2s infinite;
+}
+
+@keyframes beat {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+section {
+  padding: 80px 6%;
+}
+
+.card {
+  max-width: 1100px;
+  margin: auto;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 25px;
+  padding: 50px 35px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+.card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.card p {
+  text-align: center;
+  margin-bottom: 50px;
+  line-height: 2.8;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+/* Fixed Image Size */
+.photo {
+  position: relative;
+  height: 280px;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s ease;
+}
+
+.photo:hover img {
+  transform: scale(1.1);
+}
+
+.photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.photo:hover::after {
+  opacity: 1;
+}
+
+.caption {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  right: 15px;
+  font-size: 0.95rem;
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.photo:hover .caption {
+  opacity: 1;
+}
+
+.year-title {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 1.8rem;
+  margin: 15px 0 10px;
+}
+
+.quote {
+  margin-top: 60px;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+}
+
+footer {
+  padding: 30px;
+  text-align: center;
+  background: rgba(0,0,0,0.3);
+  margin-top: 50px;
+}
+
+/* Floating hearts */
+.floating {
+  position: fixed;
+  bottom: -30px;
+  font-size: 22px;
+  animation: float 9s linear infinite;
+  opacity: 0.6;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); opacity: 0; }
+  10% { opacity: 0.6; }
+  100% { transform: translateY(-120vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="heart">❤️</div>
+  <h1>Your Beautiful Memories 💖✨</h1>
+  <p>A journey of love, laughter and unforgettable moments together 💕</p>
+</header>
+
+<section>
+<div class="card">
+
+<h2>Moments We Cherish ✨📸</h2>
+<p>Some memories never fade — they live forever in the heart ❤️</p>
+
+<div class="gallery">
+
+<div class="year-title">📅 2024 – Beautiful Beginnings 💖</div>
+<div class="photo"><img src="images/p3.jpeg"><div class="caption">First smiles 😊</div></div>
+<div class="photo"><img src="images/p4.jpeg"><div class="caption">Moments we started 💫</div></div>
+<div class="photo"><img src="images/p24.4.jpeg"><div class="caption">Sweet memories 💕</div></div>
+
+<div class="year-title">📅 2025 – Growing Stronger 💕</div>
+<div class="photo"><img src="images/p24.2.jpeg"><div class="caption">Laughs & love 😄</div></div>
+<div class="photo"><img src="images/p24.3.jpeg"><div class="caption">Unforgettable days ✨</div></div>
+<div class="photo"><img src="images/p24.jpeg"><div class="caption">Captured happiness 📸</div></div>
+<div class="photo"><img src="images/p25.jpeg"><div class="caption">Forever favorite 💕</div></div>
+
+<div class="year-title">📅 2026 – Forever & Always 💍</div>
+<div class="photo"><img src="images/p26.jpeg"><div class="caption">Still choosing you 💘</div></div>
+<div class="photo"><img src="images/p27.jpeg"><div class="caption">Our forever story 🌸</div></div>
+<div class="photo"><img src="images/p28.jpeg"><div class="caption">A day full of smiles 🌸</div></div>
+<div class="photo"><img src="images/hp.jpeg"><div class="caption">you are my soul 💘</div></div>
+<div class="photo"><img src="images/hp1.jpeg"><div class="caption">you are my love 💘</div></div>
+
+</div>
+
+<div class="quote">
+💌 "In all the world, there is no heart for me like yours."
+</div>
+
+</div>
+</section>
+
+<footer>
+Made with ❤️ to celebrate our memories forever
+</footer>
+
+<span class="floating" style="left:10%; animation-delay:0s;">❤️</span>
+<span class="floating" style="left:35%; animation-delay:2s;">💖</span>
+<span class="floating" style="left:55%; animation-delay:4s;">💕</span>
+<span class="floating" style="left:75%; animation-delay:1s;">💘</span>
+
+</body>
+</html>
